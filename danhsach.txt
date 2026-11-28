@@ -1,0 +1,6 @@
+chu_ky: sE5ERAeKnvd0G14dMWtTzt+pMDI/p59oUpC2sNlziY4HSSDIf0w6Z2cSF6+zQ+CV2403YnPwK3NMHnKSvEtqO961XORFTc+hLTuCBzngPn351DgUdY2WoassKWwyj+T6qaNQKZFzYqO2SFdVOPlbH0CfMsp4gemRXDkidSiWvono4AVkhdk7U9f+zLdDn4dUH0ZoRqBWupyEkM/GqWkvEHay3lJNfqxBqINGuu031qMIED6li5U22ym8lj/uG98VbW8XH0oR2M2VQzlNHAFIulHHEKAyduzEcwsU2/WQiA3SvSDkqisoxx/D88UEb9Cip0LwjxDaBryuEa/lKa7krw==
+  --- noi dung duoc ky, khong sua tay ben duoi ---
+    status=on
+    message=Lien he quan ly de duoc cap phep.
+    # Danh sach may duoc phep (MA | ghi chu | het han):
+A0B0-4EC0-A7E8 | May cua Rain | 
