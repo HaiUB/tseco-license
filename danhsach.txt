@@ -1,5 +1,4 @@
-chu_ky: h/gDr/CFN8W3CuDDTPW+qfmaVXJFe7Z8ZJ0E/vDgBmNlFWoHKhQpdGhLATXtKVKHUpBeKaXWQ1q83l6WkfQG5qmeITwarwRfMn7zexoGR/mGoRBGXilsQLXxWEYEq/2/Q9Ba5e9+QcIpYV5fK+kNARqqVYjN/61nRb7TUOzZYHERtoUfPATFUpwLzBwCC/H2L9QdwN0QqLra2lb9P7KP0eRdyK6WqeXlfxc9ClbNTYG0rCvp9/ULrQg1O8bw9KHehlL5Iixv5XF9yjuJZ98h1kpAc0AlEDOV4Ndp6TXWw0bio0WbiT4s58rJW/ORgJjMkGfJeh7eESSaXqGo6OWqCA==
+chu_ky: gB+dA39J2nTWUIuUAKMTd0Tnje326Ow6BopFwoUZrfIY0Gt/YtHEzPd1NklURW7refvczrWupnZthZZVgTA8xlKsj5SaWXAgs32qtUlh+44AI658ti+SvTQllI8/L5a2T8tP8yH/JHITx/SI1FjmLGGKq9hW2eY2VH1ha7kpDbpd9Ji0eYAwc1fU2dc0BOa3aalOaiv89utJEmwLzXWW/gKWCoD/6+qslNGYDKpzlNDwuZiNhCy51qFehJi6olBBx4hPusGH3yNjoqtSXOX6Ug50m2a5JU03o2tH1W4XL7IyIbhWPv999SQVtg6iLsn5fbYq1fKfNYTGectUFmPWHA==
 --- noi dung duoc ky, khong sua tay ben duoi ---
 status=on
-message=Lien he quan ly de duoc cap phep.
-A0B0-4EC0-A7E8 | May cua Rain |
+message=May nay chua duoc cap phep, lien he quan ly.
