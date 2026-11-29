@@ -1,9 +1,9 @@
-chu_ky: 5Ha/MKsDJkHmCy+DuOc0jf4qT2j34YLWnq2lhsoxLiW/JPtys+cgwjaO/9KIqm0/6zg771qwkZ4SzOFFtuA/pGoLAjgnqIVLrRyMcG5L+kGrv6bKYh3gFudBtdKTN+veqsumo5RGhoN6bphFonkgdaLjuGWZ6/V6pj+zdfFxo3/XOf/IBX4OMxNIfQkInIdweO5FQc+dRLAkCep8e44PWFvImRf8hyURk8uff7f2a+Wi5FuDmfpzxo7alUFQJS3OWIJX+P3d0TYehyOCAVz9BQklXuVAVWcOIVHRXEiHXSkOhZmTWSkr+b58Qq+xLOXluamj4n++MugPEmsJrUjx+A==
+chu_ky: DBsnwY5I92EuhgaPKSBibS8W3qxGcPTNRCGBWKEd30a5mGyvwRGmmwDbjsYSt3q4vdwRRstkU6KfPKYK8bfk47dIgYWrrNlkSH3p6X4n57+srEVXFITsggufVpHyDtq7DcAUYYBE0+PM0tTl7DCK0EXlFuVyU+wFnBWgEeWbcFlWLi/9gmcCjXJTM4ay0x0+YiBLhu3z7mHk0qfp4QEGiX8ubOfREAIrkP8ewXvuXzoEzzvAqL1cONBgyM21UmH+qUdUhvfq40LRBRN45QVdhyDEwtu/inEycr5kFTrBdaWl77rh0hT9iAHvnn0syEJwheMkkphTfWaipXwLtq53cg==
 --- noi dung duoc ky, khong sua tay ben duoi ---
 status=on
-message=Liên hệ Trần Thanh Hải để được cấp phép
+message=Liên hệ {Minh Trang|https://www.facebook.com/profile.php?id=61597133726149} để được cấp phép
 minversion=261129.1750
 taimoi=https://raw.githubusercontent.com/HaiUB/tseco-license/main/TsEco.exe
-# Danh sach may TsEco - cap nhat luc 2026-11-29 19:52
+# Danh sach may TsEco - cap nhat luc 2026-11-30 01:03
 A0B0-4EC0-A7E8 | May cua Rain | 2026-11-30
 EB28-1E1F-8964 | Máy Đoàn TN | 2027-02-27
