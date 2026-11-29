@@ -1,9 +1,9 @@
-chu_ky: DBsnwY5I92EuhgaPKSBibS8W3qxGcPTNRCGBWKEd30a5mGyvwRGmmwDbjsYSt3q4vdwRRstkU6KfPKYK8bfk47dIgYWrrNlkSH3p6X4n57+srEVXFITsggufVpHyDtq7DcAUYYBE0+PM0tTl7DCK0EXlFuVyU+wFnBWgEeWbcFlWLi/9gmcCjXJTM4ay0x0+YiBLhu3z7mHk0qfp4QEGiX8ubOfREAIrkP8ewXvuXzoEzzvAqL1cONBgyM21UmH+qUdUhvfq40LRBRN45QVdhyDEwtu/inEycr5kFTrBdaWl77rh0hT9iAHvnn0syEJwheMkkphTfWaipXwLtq53cg==
+chu_ky: Yavy7/s9w5KG/BuqTR3emPpCb10JTB2W0trMYBu4thMqBYEBscuf92mPU0SvznZmk/IuHOhDNE2kVhk9/ZgWz4CEOKEXFJGkx5e00Cj6dT7Hzdb375jrsX0GXL9KEsrghgwnG+owxy9z6gaXK7YlpPprYYpq6pzNhuSMnRycRyYsb7XLNdNVOnGnlIDmWJACy0J6kYjMYjXVLDo6DnR10aqk4GkKuT0cgRCInmd5DwQCSJ82HZJP0/vTSMtkLbAftvIj+YvIypxxAA1P4dDi0O/muT9ibbGTgnh5o7nft2EUK5S7s/AY7XrNOuIEGCyw+TX2o7RpQwFzeNFPLfoXlg==
 --- noi dung duoc ky, khong sua tay ben duoi ---
 status=on
 message=Liên hệ {Minh Trang|https://www.facebook.com/profile.php?id=61597133726149} để được cấp phép
 minversion=261129.1750
 taimoi=https://raw.githubusercontent.com/HaiUB/tseco-license/main/TsEco.exe
-# Danh sach may TsEco - cap nhat luc 2026-11-30 01:03
-A0B0-4EC0-A7E8 | May cua Rain | 2026-11-30
+# Danh sach may TsEco - cap nhat luc 2026-11-30 01:06
+A0B0-4EC0-A7E8 | May cua Rain | 2026-11-30 | khoa
 EB28-1E1F-8964 | Máy Đoàn TN | 2027-02-27
