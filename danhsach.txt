@@ -1,6 +1,6 @@
-chu_ky: rSVIF+8E79i9zJvyMO9MHzFBbviOj4sT24Hy8rKM8q3NR+1kP986XLgZh9TesCrQBsFk1pjLjKt+tcMdbhXq3TKZkRTk6uCrs72yQbwTCxkA5wm2caipVCMCYVihp196M22bP2pjCev6IIjBmpFdkwSeyTMKgmyAdpGVuadxUTisdQ4OElglr0IHLHkg7tmdaMdeK0QQ9AO3xNrQC9I/qrilrzI2IPNVBt//CZatvCgLymMM3evQtR0hD1NSO6SUeNCqR7ZMTgqffdh/mOGEMEMYtrzgY8uwmS3I6Eq0Z/y3VGjlu65ZK26/0x8rp+su4FV2P8nSPWW2m9Us3CxuZQ==
+chu_ky: sq5d1Ce/OaqKikVu3OxtiiM2xP6th/IZiE1iM5jklbIakFsPqsXzTuIe8Po5C8Oe7EpaIYHaH0TkCiICQAw0NqEQ6CdJMkHyw9yuzXsZfowWyQ0vM1TG7pmBK1aHb4aJ/6KAJZomHS27KEXz+lmGyn+wqAiBZf3VP91nAxptHfc9hc3Ln9GNlyt/BuLL+p2mMcVaB4XiDz1dHYzXXt2AlcFpZT+xzexuapmSK6t80b2w8YvSYb2/zDugOK4CpAUcodlLmXdQOMIWH/Jc2HvxhjzJ6PrCUumwpKSakNOILkECohbsAiQzuz5BG3ytMzMhIZRMrxrzk2r7vLp2ewX6tA==
 --- noi dung duoc ky, khong sua tay ben duoi ---
 status=on
 message=Liên hệ Trần Thanh Hải để được cấp phép
-# Danh sach may TsEco - cap nhat luc 2026-11-29 17:25
-A0B0-4EC0-A7E8 | May cua Rain | 2026-11-30
+# Danh sach may TsEco - cap nhat luc 2026-11-29 17:34
+A0B0-4EC0-A7E8 | May cua Rain | 2026-11-30 | khoa
