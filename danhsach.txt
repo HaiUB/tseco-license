@@ -4,6 +4,6 @@ status=on
 message=Liên hệ {Minh Trang|https://www.facebook.com/profile.php?id=61597133726149} để được cấp phép
 minversion=261130.0116
 taimoi=https://raw.githubusercontent.com/HaiUB/tseco-license/main/TsEco.exe
-# Danh sach may TsEco - cap nhat luc 2026-12-02 01:09
+# Danh sach may TsEco - cap nhat luc 2026-12-02 01:10
 A0B0-4EC0-A7E8 | May cua Rain | 2026-12-01
 EB28-1E1F-8964 | Máy Đoàn TN | 2027-02-27
